@@ -1,0 +1,61 @@
+{
+  "summary": {
+    "runs": 5,
+    "seq_length": 20,
+    "temperature": 1.0,
+    "k": 5,
+    "per_pos_acc_mean_temp": 0.71,
+    "per_pos_acc_mean_custom": 0.62,
+    "per_pos_acc_stdev_temp": 0.03741657386773941,
+    "per_pos_acc_stdev_custom": 0.10295630140987,
+    "exact_match_rate_temp": 0.0,
+    "exact_match_rate_custom": 0.0
+  },
+  "records": [
+    {
+      "run": 0,
+      "seed": 130,
+      "ground_truth": "IAFVEPDLLLFACMSVRILY",
+      "temp_seq": "IGKVHPDLLLFVCMSVQIAY",
+      "cust_seq": "IVGVEPYSLNFACMSVQILY",
+      "per_pos_acc_temp": 0.7,
+      "per_pos_acc_custom": 0.7
+    },
+    {
+      "run": 1,
+      "seed": 140,
+      "ground_truth": "GKKVVDLELYPVLVPFKFIL",
+      "temp_seq": "GKKVVDAELYPVLNFKKFPL",
+      "cust_seq": "GKKEVDFEIYLVAKPKLDPE",
+      "per_pos_acc_temp": 0.75,
+      "per_pos_acc_custom": 0.45
+    },
+    {
+      "run": 2,
+      "seed": 150,
+      "ground_truth": "DSLEIGLNVTVFEDPNPRGG",
+      "temp_seq": "YSLLLGLNVTVDEAPNPRWG",
+      "cust_seq": "SSLLIGLAVTVFEDCNGRGG",
+      "per_pos_acc_temp": 0.7,
+      "per_pos_acc_custom": 0.75
+    },
+    {
+      "run": 3,
+      "seed": 160,
+      "ground_truth": "GLLKLNFRGLGFLYNQLPWL",
+      "temp_seq": "WLDKLVERGLVFLMAQLPWL",
+      "cust_seq": "NVYKLLFIGLGFEYAQLAWL",
+      "per_pos_acc_temp": 0.65,
+      "per_pos_acc_custom": 0.6
+    },
+    {
+      "run": 4,
+      "seed": 170,
+      "ground_truth": "VGELPALRYQTSNVFLVDAV",
+      "temp_seq": "VGELPVLRYQPIFVVLVDAV",
+      "cust_seq": "VGELYASIYQTSVEVTVAAV",
+      "per_pos_acc_temp": 0.75,
+      "per_pos_acc_custom": 0.6
+    }
+  ]
+}
